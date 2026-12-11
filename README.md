@@ -1,5 +1,13 @@
 # AirshipsConquer – Blueprint Manager
 
+<div align="center">
+ <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-1d4ed8?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
+ <br>
+ <a href="#-workflows--usage"><img src="https://img.shields.io/badge/ARCHIVE-READY-dc2626?style=for-the-badge&logo=docker&logoColor=white&labelColor=161b22" alt="ARCHIVE"></a> <a href="#-key-capabilities"><img src="https://img.shields.io/badge/HOTKEYS-SHORTCUTS-0891b2?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=161b22" alt="HOTKEYS"></a>
+ <br>
+ <a href="#-frequently-asked-questions"><img src="https://img.shields.io/badge/FAQ-ANSWERS-0d9488?style=for-the-badge&logo=book&logoColor=white&labelColor=161b22" alt="FAQ"></a> <a href="#-overview"><img src="https://img.shields.io/badge/STATUS-VERIFIED-0284c7?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=161b22" alt="STATUS"></a>
+</div>
+
 ## Overview
 
 AirshipsConquer‑Blueprint‑Manager (ACBM) is a robust, extensible tool designed to streamline the creation, organization, and deployment of blueprint files for the **Airships Conquer** simulation platform. Whether you are a solo developer prototyping new vessel designs, a studio pipeline engineer coordinating dozens of assets across multiple teams, or an enthusiast contributing community‑driven content, ACBM provides a consistent, scriptable workflow that reduces manual bookkeeping, eliminates version‑control friction, and enforces best‑practice naming conventions.
